@@ -1,0 +1,8 @@
+Thumbs.db
+.DS_Store
+Desktop.ini
+*.pem
+*.key
+*.p12
+.env
+.env.*
